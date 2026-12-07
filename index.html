@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" class="js"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>freehost.fyi: the best free hosting, nothing else</title>
+<meta name="description" content="Only the free hosts worth using, picked for each job: static sites, apps, WordPress, servers and no-code.">
+<link rel="canonical" href="https://sauravhhh.github.io/FreeHost/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sauravhhh.github.io/FreeHost/">
+<meta property="og:title" content="Host it for free.">
+<meta property="og:description" content="Only the free hosts worth using, picked for each job.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Host it for free.">
+<meta name="twitter:description" content="Only the free hosts worth using, picked for each job.">
+<meta name="twitter:image" content="og.png">
+<meta name="twitter:image:alt" content="freehost.fyi: Host it for free. Webly, Cloudflare Pages, Render and Oracle Cloud with their free tiers">
+<meta name="twitter:creator" content="@tokifyi">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .list{padding-bottom:40px}
+  .swap .from{text-decoration:none;color:var(--muted)}
+  .note{margin-top:0;font-size:14px;color:var(--muted)}
+  .row{grid-template-columns:minmax(0,1fr) 240px 32px}
+  .fr{display:none;font-size:14px;color:var(--muted);margin-top:2px}
+  @media (max-width:960px){.row{grid-template-columns:minmax(0,1fr) 32px;grid-template-areas:"ca go"}.fr{display:block}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav>
+    <a class="mark" href="#" aria-label="freehost.fyi home">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"></rect><path d="M12 7l-4.5 4.5M12 7l4.5 4.5M12 7v10" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"></path></svg>
+      <span style="color:inherit;font-weight:600">freehost<span>.fyi</span></span>
+    </a>
+    <div class="navlinks">
+      <a href="#browse">Browse</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1 class="rise">Host it for free.</h1>
+      <p class="lede rise" style="animation-delay:.08s">Only the free hosts worth using, picked for each job.</p>
+      <label class="search rise" style="animation-delay:.16s;display:block">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input id="q" type="search" placeholder="What are you hosting?" autocomplete="off" aria-label="Search by what you want to host" enterkeyhint="search">
+      </label>
+      <div class="popular rise" style="animation-delay:.24s">Popular:
+        <button class="chip">Static site</button><button class="chip">WordPress</button><button class="chip">Database</button><button class="chip">VPS</button><button class="chip">API</button>
+      </div>
+    </div>
+
+    <a class="swap rise" id="swap" style="animation-delay:.2s" href="#browse" aria-live="polite">
+      <div>
+        <div class="from" data-anim="" id="s-from">Site without code</div>
+      </div>
+      <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></div>
+      <div>
+        <div class="swap-row" data-anim="">
+          <div class="logo full"><img id="s-logo" alt="" onload="window.fitIcon&amp;&amp;fitIcon(this)" src="icons/wix.com.png"></div>
+          <div class="to" id="s-to">Wix</div>
+        </div>
+        <div class="where" data-anim="" id="s-where">Free: 500 MB storage</div>
+      </div>
+      <div class="dots" aria-hidden="true" id="dots"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i></div>
+    </a>
+  </section>
+
+  <div class="bar" id="browse">
+    <div class="wrap"><div class="cats" id="cats" role="group" aria-label="Filter by category"><button class="cat" aria-pressed="true" data-c="All">All</button><button class="cat" aria-pressed="false" data-c="Static sites">Static sites</button><button class="cat" aria-pressed="false" data-c="Apps &amp; APIs">Apps &amp; APIs</button><button class="cat" aria-pressed="false" data-c="PHP &amp; WordPress">PHP &amp; WordPress</button><button class="cat" aria-pressed="false" data-c="Servers">Servers</button><button class="cat" aria-pressed="false" data-c="No-code">No-code</button></div></div>
+  </div>
+
+  <section class="wrap list" id="list" aria-label="Free hosts"><div class="group"><h2>Static sites</h2><a class="row" href="https://webly.ai?ref=freehost.fyi" target="_blank" rel="noopener" style="transition-delay: 0ms;">
+    <div class="ca"><div class="ico full" data-l="W"><img loading="lazy" alt="" src="icons/webly.ai.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Webly<span class="sp">Ours</span></div><div class="ds">Website hosting for AI agents. Get a live link in seconds.</div><div class="fr">25 sites, no card</div></div></div>
+    <div class="city">25 sites, no card</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row" href="https://pages.cloudflare.com" target="_blank" rel="noopener" style="transition-delay: 40ms;">
+    <div class="ca"><div class="ico full" data-l="C"><img loading="lazy" alt="" src="icons/cloudflare.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Cloudflare Pages</div><div class="ds">Fast static sites on Cloudflare's network.</div><div class="fr">Unlimited bandwidth, 500 builds</div></div></div>
+    <div class="city">Unlimited bandwidth, 500 builds</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row" href="https://netlify.com" target="_blank" rel="noopener" style="transition-delay: 80ms;">
+    <div class="ca"><div class="ico full" data-l="N"><img loading="lazy" alt="" src="icons/netlify.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Netlify</div><div class="ds">Deploy from Git with previews and forms.</div><div class="fr">300 credits/mo (~15 GB)</div></div></div>
+    <div class="city">300 credits/mo (~15 GB)</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row pre" href="https://pages.github.com" target="_blank" rel="noopener" style="transition-delay: 120ms;">
+    <div class="ca"><div class="ico" data-l="G"><img loading="lazy" alt="" src="icons/pages.github.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">GitHub Pages</div><div class="ds">Websites straight from a GitHub repo.</div><div class="fr">Unlimited sites, public repos</div></div></div>
+    <div class="city">Unlimited sites, public repos</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row pre" href="https://vercel.com" target="_blank" rel="noopener" style="transition-delay: 160ms;">
+    <div class="ca"><div class="ico full" data-l="V"><img loading="lazy" alt="" src="icons/vercel.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Vercel</div><div class="ds">Frontend-first deploys, home of Next.js.</div><div class="fr">100 GB/mo, personal use only</div></div></div>
+    <div class="city">100 GB/mo, personal use only</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a></div><div class="group"><h2>Apps &amp; APIs</h2><a class="row pre" href="https://render.com" target="_blank" rel="noopener" style="transition-delay: 200ms;">
+    <div class="ca"><div class="ico" data-l="R"><img loading="lazy" alt="" src="icons/render.com.svg" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Render</div><div class="ds">App and database hosting from a repo.</div><div class="fr">750 hrs/mo, sleeps when idle</div></div></div>
+    <div class="city">750 hrs/mo, sleeps when idle</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row pre" href="https://firebase.google.com" target="_blank" rel="noopener" style="transition-delay: 240ms;">
+    <div class="ca"><div class="ico" data-l="F"><img loading="lazy" alt="" src="icons/firebase.google.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Firebase</div><div class="ds">Google's hosting with a database built in.</div><div class="fr">10 GB storage, 360 MB/day</div></div></div>
+    <div class="city">10 GB storage, 360 MB/day</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row pre" href="https://workers.cloudflare.com" target="_blank" rel="noopener" style="transition-delay: 280ms;">
+    <div class="ca"><div class="ico full" data-l="C"><img loading="lazy" alt="" src="icons/cloudflare.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Cloudflare Workers</div><div class="ds">Edge compute close to every user.</div><div class="fr">100k requests a day</div></div></div>
+    <div class="city">100k requests a day</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row pre" href="https://aws.amazon.com/lambda" target="_blank" rel="noopener" style="transition-delay: 0ms;">
+    <div class="ca"><div class="ico full" data-l="A"><img loading="lazy" alt="" src="icons/aws.amazon.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">AWS Lambda</div><div class="ds">Serverless compute from Amazon.</div><div class="fr">1M requests/mo, card needed</div></div></div>
+    <div class="city">1M requests/mo, card needed</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a></div><div class="group"><h2>PHP &amp; WordPress</h2><a class="row pre" href="https://infinityfree.com" target="_blank" rel="noopener" style="transition-delay: 40ms;">
+    <div class="ca"><div class="ico" data-l="I"><img loading="lazy" alt="" src="icons/infinityfree.net.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">InfinityFree</div><div class="ds">PHP and MySQL hosting.</div><div class="fr">5 GB disk</div></div></div>
+    <div class="city">5 GB disk</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a></div><div class="group"><h2>Servers</h2><a class="row pre" href="https://oracle.com/cloud" target="_blank" rel="noopener" style="transition-delay: 80ms;">
+    <div class="ca"><div class="ico" data-l="O"><img loading="lazy" alt="" src="icons/oracle.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Oracle Cloud</div><div class="ds">Always Free virtual machines.</div><div class="fr">2 ARM cores, 12 GB, card needed</div></div></div>
+    <div class="city">2 ARM cores, 12 GB, card needed</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row pre" href="https://cloud.google.com" target="_blank" rel="noopener" style="transition-delay: 120ms;">
+    <div class="ca"><div class="ico" data-l="G"><img loading="lazy" alt="" src="icons/cloud.google.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Google Cloud</div><div class="ds">Compute Engine always-free tier.</div><div class="fr">1 e2-micro VM (US), card needed</div></div></div>
+    <div class="city">1 e2-micro VM (US), card needed</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row pre" href="https://instabox.sh" target="_blank" rel="noopener" style="transition-delay: 160ms;">
+    <div class="ca"><div class="ico full" data-l="I"><img loading="lazy" alt="" src="icons/instabox.sh.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Instabox</div><div class="ds">A cloud Linux machine for each coding agent.</div><div class="fr">4 vCPU, 8 GB, pauses when idle</div></div></div>
+    <div class="city">4 vCPU, 8 GB, pauses when idle</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a></div><div class="group"><h2>No-code</h2><a class="row pre" href="https://wix.com" target="_blank" rel="noopener" style="transition-delay: 200ms;">
+    <div class="ca"><div class="ico full" data-l="W"><img loading="lazy" alt="" src="icons/wix.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Wix</div><div class="ds">Drag-and-drop website builder.</div><div class="fr">500 MB storage</div></div></div>
+    <div class="city">500 MB storage</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row pre" href="https://framer.com" target="_blank" rel="noopener" style="transition-delay: 240ms;">
+    <div class="ca"><div class="ico full" data-l="F"><img loading="lazy" alt="" src="icons/framer.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">Framer</div><div class="ds">Design and publish sites like you would in Figma.</div><div class="fr">framer.website + badge</div></div></div>
+    <div class="city">framer.website + badge</div>
+    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a></div></section>
+</main>
+
+<footer class="wrap">
+  <p class="note">Missed a good one? <a href="https://x.com/tokifyi" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Let me know</a> and I'll add it.</p>
+  <div class="big" aria-hidden="true">freehost<span>.fyi</span></div>
+  <div class="legal"><span>© 2026 freehost.fyi</span><span>Made by <a href="https://x.com/tokifyi" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">Toki</a>, founder of <a href="https://webly.ai?ref=freehost.fyi" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">Webly</a></span></div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+function fitIcon(img){
+  try{
+    const c=document.createElement('canvas'),n=32;c.width=c.height=n;const x=c.getContext('2d');x.drawImage(img,0,0,n,n);
+    const a=[[1,1],[n-2,1],[1,n-2],[n-2,n-2]].map(([i,j])=>x.getImageData(i,j,1,1).data[3]);
+    img.parentNode.classList.toggle('full', a.every(v=>v>200));
+  }catch(e){}
+}
+// for: what you're hosting · free: the headline of the free tier · k: extra search words
+const T = [
+  {group:'Static sites', for:'Anything an AI made', name:'Webly', url:'webly.ai', ico:'webly.ai', desc:'Website hosting for AI agents. Get a live link in seconds.', free:'25 sites, no card', k:'static html site ai agent mcp claude chatgpt', sponsored:true},
+  {group:'Static sites', for:'Static site', name:'Cloudflare Pages', url:'pages.cloudflare.com', ico:'cloudflare.com', desc:'Fast static sites on Cloudflare\'s network.', free:'Unlimited bandwidth, 500 builds', k:'html portfolio docs react vite astro'},
+  {group:'Static sites', for:'Portfolio', name:'Netlify', url:'netlify.com', ico:'netlify.com', desc:'Deploy from Git with previews and forms.', free:'300 credits/mo (~15 GB)', k:'static html docs react vite astro jamstack'},
+  {group:'Static sites', for:'Docs', name:'GitHub Pages', url:'pages.github.com', ico:'pages.github.com', desc:'Websites straight from a GitHub repo.', free:'Unlimited sites, public repos', k:'static html portfolio jekyll blog'},
+  {group:'Static sites', for:'Next.js app', name:'Vercel', url:'vercel.com', ico:'vercel.com', desc:'Frontend-first deploys, home of Next.js.', free:'100 GB/mo, personal use only', k:'static react nextjs frontend'},
+  {group:'Apps & APIs', for:'Backend app', name:'Render', url:'render.com', ico:'render.com', desc:'App and database hosting from a repo.', free:'750 hrs/mo, sleeps when idle', k:'backend api docker python node server database'},
+  {group:'Apps & APIs', for:'App + database', name:'Firebase', url:'firebase.google.com', ico:'firebase.google.com', desc:'Google\'s hosting with a database built in.', free:'10 GB storage, 360 MB/day', k:'backend api database auth google'},
+  {group:'Apps & APIs', for:'Serverless function', name:'Cloudflare Workers', url:'workers.cloudflare.com', ico:'cloudflare.com', desc:'Edge compute close to every user.', free:'100k requests a day', k:'serverless edge api javascript'},
+  {group:'Apps & APIs', for:'Serverless function', name:'AWS Lambda', url:'aws.amazon.com/lambda', ico:'aws.amazon.com', desc:'Serverless compute from Amazon.', free:'1M requests/mo, card needed', k:'serverless api amazon'},
+  {group:'PHP & WordPress', for:'WordPress', name:'InfinityFree', url:'infinityfree.com', ico:'infinityfree.net', desc:'PHP and MySQL hosting.', free:'5 GB disk', k:'php mysql wordpress cpanel'},
+  {group:'Servers', for:'Server', name:'Oracle Cloud', url:'oracle.com/cloud', ico:'oracle.com', desc:'Always Free virtual machines.', free:'2 ARM cores, 12 GB, card needed', k:'vps vm server linux'},
+  {group:'Servers', for:'Server', name:'Google Cloud', url:'cloud.google.com', ico:'cloud.google.com', desc:'Compute Engine always-free tier.', free:'1 e2-micro VM (US), card needed', k:'vps vm server linux'},
+  {group:'Servers', for:'Agent sandbox', name:'Instabox', url:'instabox.sh', ico:'instabox.sh', desc:'A cloud Linux machine for each coding agent.', free:'4 vCPU, 8 GB, pauses when idle', k:'vps vm server linux sandbox agent claude code cloud computer'},
+  {group:'No-code', for:'Site without code', name:'Wix', url:'wix.com', ico:'wix.com', desc:'Drag-and-drop website builder.', free:'500 MB storage', k:'builder nocode drag drop'},
+  {group:'No-code', for:'Designer site', name:'Framer', url:'framer.com', ico:'framer.com', desc:'Design and publish sites like you would in Figma.', free:'framer.website + badge', k:'builder nocode design figma landing page'},
+];
+const ORDER = ['Static sites','Apps & APIs','PHP & WordPress','Servers','No-code'];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fav = d => `icons/${encodeURIComponent(d)}${d==='render.com'?'.svg':'.png'}`;
+const goIco = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+let cat = 'All', q = '';
+const $ = id => document.getElementById(id);
+
+function renderCats(){
+  $('cats').innerHTML = ['All', ...ORDER].map(c => `<button class="cat" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('');
+}
+function row(t){
+  return `<a class="row pre" href="https://${esc(t.url)}${t.sponsored?'?ref=freehost.fyi':''}" target="_blank" rel="noopener">
+    <div class="ca"><div class="ico" data-l="${esc(t.name[0])}"><img loading="lazy" alt="" src="${fav(t.ico)}" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
+      <div class="tx"><div class="nm">${esc(t.name)}${t.sponsored?'<span class="sp">Ours</span>':''}</div><div class="ds">${esc(t.desc)}</div><div class="fr">${esc(t.free)}</div></div></div>
+    <div class="city">${esc(t.free)}</div>
+    <div class="go" aria-hidden="true">${goIco}</div></a>`;
+}
+function render(){
+  const s = q.trim().toLowerCase();
+  const hit = t => !s || s.split(/\s+/).every(w => [t.for,t.name,t.desc,t.group,t.k].join(' ').toLowerCase().includes(w));
+  const rows = T.filter(t => (cat==='All'||t.group===cat) && hit(t));
+  let html = '';
+  if (!rows.length) html = `<p class="empty">Nothing free for “${esc(q)}” yet. </p>`;
+  else if (s) html = `<div class="group"><h2>For “${esc(q)}”</h2>${rows.map(row).join('')}</div>`;
+  else (cat==='All'?ORDER:[cat]).forEach(g => {
+    const list = rows.filter(t => t.group===g);
+    if (list.length) html += `<div class="group"><h2>${g}</h2>${list.map(row).join('')}</div>`;
+  });
+  $('list').innerHTML = html;
+  reveal();
+}
+let io;
+function reveal(){
+  if (io) io.disconnect();
+  io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.remove('pre'); io.unobserve(e.target);} }), {rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.row.pre').forEach((r,i) => { r.style.transitionDelay = (i%8)*40+'ms'; io.observe(r); });
+}
+$('cats').addEventListener('click', e => { const b = e.target.closest('.cat'); if(!b) return; cat = b.dataset.c; renderCats(); render(); });
+$('q').addEventListener('input', e => { q = e.target.value; render(); });
+$('q').addEventListener('keydown', e => { if (e.key==='Enter'){ e.preventDefault(); e.target.blur(); $('browse').scrollIntoView({behavior:'smooth'}); } });
+document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
+  $('q').value = q = c.textContent; cat='All'; renderCats(); render();
+  $('browse').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto':'smooth'});
+}));
+renderCats(); render();
+
+// hero card: cycle "what you host → best free host"
+const PAIRS = ['Cloudflare Pages','Webly','Render','InfinityFree','Oracle Cloud','Wix'].map(n => T.find(t => t.name===n));
+$('dots').innerHTML = PAIRS.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+let k = 0;
+const swap = $('swap');
+function show(t){
+  $('s-from').textContent = t.for;
+  $('s-to').textContent = t.name;
+  $('s-logo').src = fav(t.ico);
+  $('s-where').textContent = 'Free: ' + t.free.charAt(0).toLowerCase() + t.free.slice(1);
+  [...$('dots').children].forEach((d,i)=>d.classList.toggle('on', i===k));
+}
+show(PAIRS[0]);
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  setInterval(() => {
+    if (document.hidden) return;
+    swap.classList.add('out');
+    setTimeout(() => { k = (k+1)%PAIRS.length; show(PAIRS[k]); swap.classList.remove('out'); }, 360);
+  }, 2800);
+}
+</script>
+
+
+</body></html>
