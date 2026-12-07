@@ -17,8 +17,7 @@
 <meta name="twitter:title" content="Host it for free.">
 <meta name="twitter:description" content="Only the free hosts worth using, picked for each job.">
 <meta name="twitter:image" content="og.png">
-<meta name="twitter:image:alt" content="freehost.fyi: Host it for free. Webly, Cloudflare Pages, Render and Oracle Cloud with their free tiers">
-<meta name="twitter:creator" content="@tokifyi">
+<meta name="twitter:image:alt" content="freehost.fyi: Host it for free. Cloudflare Pages, Render and Oracle Cloud with their free tiers">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -80,11 +79,7 @@
     <div class="wrap"><div class="cats" id="cats" role="group" aria-label="Filter by category"><button class="cat" aria-pressed="true" data-c="All">All</button><button class="cat" aria-pressed="false" data-c="Static sites">Static sites</button><button class="cat" aria-pressed="false" data-c="Apps &amp; APIs">Apps &amp; APIs</button><button class="cat" aria-pressed="false" data-c="PHP &amp; WordPress">PHP &amp; WordPress</button><button class="cat" aria-pressed="false" data-c="Servers">Servers</button><button class="cat" aria-pressed="false" data-c="No-code">No-code</button></div></div>
   </div>
 
-  <section class="wrap list" id="list" aria-label="Free hosts"><div class="group"><h2>Static sites</h2><a class="row" href="https://webly.ai?ref=freehost.fyi" target="_blank" rel="noopener" style="transition-delay: 0ms;">
-    <div class="ca"><div class="ico full" data-l="W"><img loading="lazy" alt="" src="icons/webly.ai.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
-      <div class="tx"><div class="nm">Webly<span class="sp">Ours</span></div><div class="ds">Website hosting for AI agents. Get a live link in seconds.</div><div class="fr">25 sites, no card</div></div></div>
-    <div class="city">25 sites, no card</div>
-    <div class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></div></a><a class="row" href="https://pages.cloudflare.com" target="_blank" rel="noopener" style="transition-delay: 40ms;">
+  <section class="wrap list" id="list" aria-label="Free hosts"><div class="group"><h2>Static sites</h2><a class="row" href="https://pages.cloudflare.com" target="_blank" rel="noopener" style="transition-delay: 40ms;">
     <div class="ca"><div class="ico full" data-l="C"><img loading="lazy" alt="" src="icons/cloudflare.com.png" onload="fitIcon(this)" onerror="this.parentNode.classList.add('mono');this.remove()"></div>
       <div class="tx"><div class="nm">Cloudflare Pages</div><div class="ds">Fast static sites on Cloudflare's network.</div><div class="fr">Unlimited bandwidth, 500 builds</div></div></div>
     <div class="city">Unlimited bandwidth, 500 builds</div>
@@ -144,9 +139,9 @@
 </main>
 
 <footer class="wrap">
-  <p class="note">Missed a good one? <a href="https://x.com/tokifyi" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Let me know</a> and I'll add it.</p>
+  <p class="note">Missed a good one? <a href="https://github.com/sauravhhh" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Let me know</a> and I'll add it.</p>
   <div class="big" aria-hidden="true">freehost<span>.fyi</span></div>
-  <div class="legal"><span>© 2026 freehost.fyi</span><span>Made by <a href="https://x.com/tokifyi" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">Toki</a>, founder of <a href="https://webly.ai?ref=freehost.fyi" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">Webly</a></span></div>
+  <div class="legal"><span>© 2026 freehost.fyi</span><span>Made by <a href="https://github.com/sauravhhh" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">sauravhhh</a></span></div>
 </footer>
 
 <script>
@@ -160,7 +155,6 @@ function fitIcon(img){
 }
 // for: what you're hosting · free: the headline of the free tier · k: extra search words
 const T = [
-  {group:'Static sites', for:'Anything an AI made', name:'Webly', url:'webly.ai', ico:'webly.ai', desc:'Website hosting for AI agents. Get a live link in seconds.', free:'25 sites, no card', k:'static html site ai agent mcp claude chatgpt', sponsored:true},
   {group:'Static sites', for:'Static site', name:'Cloudflare Pages', url:'pages.cloudflare.com', ico:'cloudflare.com', desc:'Fast static sites on Cloudflare\'s network.', free:'Unlimited bandwidth, 500 builds', k:'html portfolio docs react vite astro'},
   {group:'Static sites', for:'Portfolio', name:'Netlify', url:'netlify.com', ico:'netlify.com', desc:'Deploy from Git with previews and forms.', free:'300 credits/mo (~15 GB)', k:'static html docs react vite astro jamstack'},
   {group:'Static sites', for:'Docs', name:'GitHub Pages', url:'pages.github.com', ico:'pages.github.com', desc:'Websites straight from a GitHub repo.', free:'Unlimited sites, public repos', k:'static html portfolio jekyll blog'},
@@ -223,7 +217,7 @@ document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () =
 renderCats(); render();
 
 // hero card: cycle "what you host → best free host"
-const PAIRS = ['Cloudflare Pages','Webly','Render','InfinityFree','Oracle Cloud','Wix'].map(n => T.find(t => t.name===n));
+const PAIRS = ['Cloudflare Pages','Render','InfinityFree','Oracle Cloud','Wix'].map(n => T.find(t => t.name===n));
 $('dots').innerHTML = PAIRS.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
 let k = 0;
 const swap = $('swap');
